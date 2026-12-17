@@ -4,6 +4,7 @@ import java.util.Collection;
 import java.util.List;
 
 import org.bukkit.entity.Player;
+
 import com.franco.thetowers.game.TeamManager;
 
 import io.papermc.paper.command.brigadier.BasicCommand;
