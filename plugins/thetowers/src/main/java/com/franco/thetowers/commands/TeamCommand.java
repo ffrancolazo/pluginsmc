@@ -1,11 +1,9 @@
 package com.franco.thetowers.commands;
 
-import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
 
 import org.bukkit.entity.Player;
-import com.franco.thetowers.game.Team;
 import com.franco.thetowers.game.TeamManager;
 
 import io.papermc.paper.command.brigadier.BasicCommand;
@@ -30,8 +28,8 @@ public class TeamCommand implements BasicCommand {
 
         switch (args[0].toLowerCase()) {
             case "list":
-                source.getSender().sendRichMessage("<green>[The Towers]</green> <red>Red team: " + redTeam.getCountPlayers());
-                source.getSender().sendRichMessage("<green>[The Towers]</green> <blue>Blue team: " + blueTeam.getCountPlayers());
+                source.getSender().sendRichMessage("<green>[The Towers]</green> <red>Red team: " + tm.getRedTeam().getCountPlayers());
+                source.getSender().sendRichMessage("<green>[The Towers]</green> <blue>Blue team: " + tm.getBlueTeam().getCountPlayers());
                 break;
             case "red":
                 if (tm.getRedTeam().existPlayer(playerThatInput) || tm.getBlueTeam().existPlayer(playerThatInput)) {

@@ -4,6 +4,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 import com.franco.thetowers.commands.TeamCommand;
 import com.franco.thetowers.game.GameManager;
+import com.franco.thetowers.game.TeamManager;
 import com.franco.thetowers.listeners.PlayerListener;
 
 import io.papermc.paper.command.brigadier.BasicCommand;
@@ -21,7 +22,7 @@ public class TheTowersPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
 
-        BasicCommand teamCommand = new TeamCommand();
+        BasicCommand teamCommand = new TeamCommand(new TeamManager());
         this.registerCommand("team", teamCommand);
 
         getServer().getPluginManager().registerEvents(new PlayerListener(this), this);
