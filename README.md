@@ -22,3 +22,10 @@ Los plugins son compilados con Gradle y desplegados remotamente usando SSH/SCP.
 - Linux / Ubuntu
 - SSH / SCP
 - tmux
+
+## The Towers pl
+
+| Funcionalidad | Descripción |
+|---|---|
+| `1. Fila de espera` | Los jugadores que entran al server ingresan a una fila automaticamente. |
+
