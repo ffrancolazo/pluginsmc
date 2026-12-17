@@ -3,6 +3,7 @@ package com.franco.thetowers.game;
 import java.util.List;
 
 import org.bukkit.entity.Player;
+import org.bukkit.Location;
 
 // Representar los equipos.
 public class Team {
@@ -10,11 +11,13 @@ public class Team {
     private String name;
     private List<Player> players;
     private int score;
+    private final Location spawn;
 
-    public Team(String name, List<Player> players, int score) {
+    public Team(String name, List<Player> players, int score, Location spawn) {
         this.name = name;
         this.players = players;
         this.score = score;
+        this.spawn = spawn;
     }
 
     public void addPlayerToTheTeam(Player player) {
