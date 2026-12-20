@@ -39,9 +39,9 @@ tmux (terminal multiplexer) es un programa que nos permite tener varias terminal
 
 Ejemplo típico:
 
-tmux new -s minecraft     # creás la sesión
-java -jar server.jar      # arrancás el servidor
-Ctrl+b y después d      # te desconectás, el servidor sigue vivo
+tmux new -s minecraft     # creás la sesión<br>
+java -jar server.jar      # arrancás el servidor<br>
+Ctrl+b y después d      # te desconectás, el servidor sigue vivo<br>
 tmux attach -t minecraft  # más tarde volvés y ves la consola
 
 ## The Towers plugin
