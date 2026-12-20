@@ -37,12 +37,12 @@ libvirt/virsh/virt-manager son las herramientas de gestión que se usan por enci
 
 tmux (terminal multiplexer) es un programa que nos permite tener varias terminales dentro de una sola ventana, y sobre todo, dejar sesiones corriendo en segundo plano aunque cerremos la terminal o se corte la conexion por SSH.
 
-`Ejemplo típico:
+Ejemplo típico:
 
 tmux new -s minecraft     # creás la sesión
 java -jar server.jar      # arrancás el servidor
 <!-- Ctrl+b y después d      # te desconectás, el servidor sigue vivo -->
-tmux attach -t minecraft  # más tarde volvés y ves la consola`
+tmux attach -t minecraft  # más tarde volvés y ves la consola
 
 ## The Towers plugin
 
