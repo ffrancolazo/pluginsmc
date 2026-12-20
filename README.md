@@ -23,7 +23,28 @@ Los plugins son compilados con Gradle y desplegados remotamente usando SSH/SCP.
 - SSH / SCP
 - tmux
 
-## The Towers pl
+## virsh
+
+Utilizamos `virsh` para administrar máquinas virtuales a través de `libvirt`, la libreria/API que funciona como capa de gestión sobre distintos hipervisores (KVM/QEMU principalmente, pero también Xen, LXC, VirtualBox, etc.).
+
+Nos permite hacer desde la terminal lo que hariamos con una interfaz grafica como virt-manager: Crear, iniciar, apagar, reiniciar y eliminar VMs. Ver el estado y recursos de cada una. Administrar redes virtuales y almacenamiento, y algunas cosas mas. 
+
+KVM se encarga de la virtualización del CPU y la memoria (vive en el kernel).
+QEMU emula el resto del hardware de la VM: disco, placa de red, video, USB, etc.
+libvirt/virsh/virt-manager son las herramientas de gestión que se usan por encima.
+
+## tmux
+
+tmux (terminal multiplexer) es un programa que nos permite tener varias terminales dentro de una sola ventana, y sobre todo, dejar sesiones corriendo en segundo plano aunque cerremos la terminal o se corte la conexion por SSH.
+
+`Ejemplo típico:
+
+tmux new -s minecraft     # creás la sesión
+java -jar server.jar      # arrancás el servidor
+<!-- Ctrl+b y después d      # te desconectás, el servidor sigue vivo -->
+tmux attach -t minecraft  # más tarde volvés y ves la consola`
+
+## The Towers plugin
 
 | Funcionalidad | Descripción |
 |---|---|
