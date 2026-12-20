@@ -41,7 +41,7 @@ Ejemplo típico:
 
 tmux new -s minecraft     # creás la sesión
 java -jar server.jar      # arrancás el servidor
-<!-- Ctrl+b y después d      # te desconectás, el servidor sigue vivo -->
+Ctrl+b y después d      # te desconectás, el servidor sigue vivo
 tmux attach -t minecraft  # más tarde volvés y ves la consola
 
 ## The Towers plugin
